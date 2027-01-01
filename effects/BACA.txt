@@ -1,0 +1,2 @@
+Letakkan explosion.efkefc, smoke.efkefc, impact.efkefc di sini (dibuat dengan editor Effekseer).
+Tanpa berkas ini game memakai partikel bawaan Godot.
